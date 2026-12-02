@@ -1,0 +1,8 @@
+tests/out/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+node_modules/
+supabase/datos-familia.sql
+CLAUDE.md
